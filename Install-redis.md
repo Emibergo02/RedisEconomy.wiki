@@ -5,5 +5,5 @@
 4. Click on the database named "yourname-free-db"
 5. There is a parameter called **Public Endpoint** where you would find a `very-long-hostname:port`
 6. In the **Security** section you would find **username** and **password**
-7. Now you can build your redis-uri like this `redis://username:password@very-long-hostname:port`
+7. Now you can set your credentials inside config.yml
 8. Done
